@@ -1,0 +1,8 @@
+n=int(input("Nhập số:"))
+s=0
+i=1
+while i <= n:
+    i+=1
+    s += i**2
+print(s)
+    
